@@ -1,0 +1,35 @@
+{
+  "monthlySpending": 52480,
+  "monthlyBudget": 100000,
+  "savingsThisMonth": 47520,
+  "spendingTrend": [
+    {
+      "day": "1",
+      "amt": 1200
+    },
+    {
+      "day": "5",
+      "amt": 5400
+    },
+    {
+      "day": "10",
+      "amt": 12300
+    },
+    {
+      "day": "15",
+      "amt": 22000
+    },
+    {
+      "day": "20",
+      "amt": 31000
+    },
+    {
+      "day": "25",
+      "amt": 38000
+    },
+    {
+      "day": "30",
+      "amt": 52480
+    }
+  ]
+}

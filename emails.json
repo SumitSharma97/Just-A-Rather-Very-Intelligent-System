@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1781620614309,
+    "sender": "Me",
+    "time": "08:06 pm",
+    "subject": "test",
+    "body": "test",
+    "unread": false
+  },
+  {
+    "id": 1,
+    "sender": "Aman (Lead Developer)",
+    "time": "10:15 AM",
+    "subject": "Website REDESIGN proposal updates",
+    "body": "Hi Sumit,\n\nI have committed the final CSS grid layout updates for the client review panel. Let me know if we need to sync before the meeting.\n\nThanks,\nAman",
+    "unread": false
+  },
+  {
+    "id": 2,
+    "sender": "Neha (Project Lead)",
+    "time": "09:30 AM",
+    "subject": "Manali trip tickets booking confirmation",
+    "body": "Hey Sumit,\n\nI have locked the hotel bookings for our Manali family trip! Please review the attached vouchers and confirm details.\n\nCheers,\nNeha",
+    "unread": false
+  },
+  {
+    "id": 3,
+    "sender": "Rahul Gupta",
+    "time": "Yesterday",
+    "subject": "AI Agency Competitor report feedback",
+    "body": "Hello Sumit,\n\nI read through the latest competitive intelligence brief. The section comparing model latencies was very helpful.\n\nBest,\nRahul",
+    "unread": false
+  }
+]

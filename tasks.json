@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "time": "10:00 AM",
+    "title": "Client Meeting",
+    "desc": "Discuss new project proposal",
+    "done": true,
+    "icon": "💬",
+    "priority": "high"
+  },
+  {
+    "id": 2,
+    "time": "12:30 PM",
+    "title": "Review Website Redesign",
+    "desc": "Final review with team",
+    "done": true,
+    "icon": "🖥️",
+    "priority": "high"
+  },
+  {
+    "id": 3,
+    "time": "03:00 PM",
+    "title": "AI Research",
+    "desc": "Compare LLM performance",
+    "done": true,
+    "icon": "🤖",
+    "priority": "medium"
+  },
+  {
+    "id": 4,
+    "time": "05:30 PM",
+    "title": "Gym Session",
+    "desc": "Chest & Shoulders",
+    "done": true,
+    "icon": "💪",
+    "priority": "low"
+  },
+  {
+    "id": 5,
+    "time": "07:30 PM",
+    "title": "Family Time",
+    "desc": "Dinner with family",
+    "done": true,
+    "icon": "🏠",
+    "priority": "medium"
+  },
+  {
+    "id": 1781621571335,
+    "time": "08:22 pm",
+    "title": "Finalize design layout",
+    "desc": "",
+    "done": true,
+    "icon": "📝",
+    "priority": "medium"
+  }
+]

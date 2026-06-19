@@ -1,0 +1,36 @@
+{
+  "steps": 9500,
+  "calories": 428,
+  "bpm": 84,
+  "goalPct": 95,
+  "log": [
+    {
+      "day": "Mon",
+      "steps": 6800
+    },
+    {
+      "day": "Tue",
+      "steps": 7846
+    },
+    {
+      "day": "Wed",
+      "steps": 9100
+    },
+    {
+      "day": "Thu",
+      "steps": 5400
+    },
+    {
+      "day": "Fri",
+      "steps": 8300
+    },
+    {
+      "day": "Sat",
+      "steps": 11000
+    },
+    {
+      "day": "Sun",
+      "steps": 9500
+    }
+  ]
+}
